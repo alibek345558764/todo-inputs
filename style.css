@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body {
+font-family: Arial, sans-serif;
+background-color: #f6f6f6;
+margin: 0;
+padding: 20px;
+display: flex;
+justify-content: center;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+#form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 300px;
+  transition: 0.3s ease;
+  transform: translateX(-150px);
+}
+
+#form-container input {
+    width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.25s ease;
+  background: #f8f8f8;
+}
+
+#form-container input:focus {
+  border-color: #007bff;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+}
+
+#add-btn {
+  background: linear-gradient(135deg, #28a745, #218838);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#add-btn:hover {
+  background: linear-gradient(135deg, #34d058, #28a745);
+  transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+  body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #form-container {
+    width: 90%;
+  }
+}
+
+#card-todo {
+  width: 220px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease;
+  transform: translateX(200px);
+  margin-top: -400px;
+}
+
+
+
+#img-todo {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  background-color: #f7f7f7;
+}
+
+#card-todo::before {
+  content: "-50%";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ff6a00;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+
+#sum-todo {
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+  margin: 8px 12px 0;
+}
+
+
+
+#car-todo {
+  font-size: 14px;
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 12px;
+}
+
+#coment-todo {
+  margin: 10px 12px;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.2;
+}
+
+#stars-todo {
+  margin: 0 12px 10px;
+  color: orange;
+  font-size: 18px;
+}
+
+#btn-korzina-todo {
+  display: block;
+  width: calc(100% - 24px);
+  margin: 0 auto 12px;
+  background-color: #4caf50;
+  border: 1px solid #4caf50;
+  color: white;
+  font-size: 14px;
+  padding: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+
+#btn-korzina-todo:hover {
+  background: linear-gradient(135deg, #34d058, #28a745);
+  transform: scale(1.03);
+}
